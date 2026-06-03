@@ -1,0 +1,11 @@
+{
+  "title": "Bloggian",
+  "description": "Markdown 기반 정적 블로그",
+  "baseUrl": "https://bloggian.example.com",
+  "language": "ko",
+  "theme": {
+    "accentColor": "#2563eb",
+    "headingFont": "default",
+    "codeTheme": "github-dark"
+  }
+}
